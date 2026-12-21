@@ -10,7 +10,7 @@ I build scalable web applications, enterprise systems, and digital solutions tha
 * **Backend:** Node 
 * **Frontend:** JavaScript · Vue.js · React . TAILWIND
 * **Database:** MySQL · PostgreSQL · MongoDB
-* **Business:** ERP · Odoo · REST APIs · Automation
+* **Business:** Web Apps .Mobile Apps · REST APIs · Automation
 
 ## 🚀 Interests
 
